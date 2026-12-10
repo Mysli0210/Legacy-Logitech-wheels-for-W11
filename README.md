@@ -6,6 +6,11 @@ not playing nice with Windows 10 and 11.
 With this i am trying to first and foremost trying to fight the huge amount of e-waste, being generated unneccesarily.
 but certainly also give people a way easier way to just make what they bought, actually work as it should.
 
+## Without kernel drivers (Memory Integrity stays on)
+
+- **Driving Force Pro, G25, Driving Force GT, G27:** use the [Wheels](Wheels/README.md) folder. It switches the wheel to native mode and enables force feedback entirely from user mode. No test signing or driver certificate is needed, and Core Isolation / Memory Integrity can stay on.
+- **G940:** use the [G940](G940/README.md) folder.
+
 Now, logitech gaming software wont be needed for this to work, nor does it work properly in w11. I probably wont be able to fix that. 
 There are however ways to have the UI show in the USB game controller menu, but decided not to include it as of yet.
 
